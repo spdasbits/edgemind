@@ -1,3 +1,5 @@
+<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/d9f58798-84c6-4e1c-8f68-624486fe3593" />
+
 # EdgeMind 🚗⚡
 
 **Edge AI System for Sensor Fusion (LiDAR + Radar)**
